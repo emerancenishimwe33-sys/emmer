@@ -1,0 +1,30 @@
+:root {
+  --primary: #1a5f7a;
+  --secondary: #1abc9c;
+  --dark: #2c3e50;
+  --light: #eef2f7;
+}
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.btn {
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+}
